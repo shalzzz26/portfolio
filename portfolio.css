@@ -1,0 +1,386 @@
+.back{
+    /* height: 100vh;
+    width: 100vw; */
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.box{
+    height: 100%vh;
+    width: 100%vw;
+   background-color: black;
+ 
+}
+.heading{
+    height: 10vh;
+    width: inherit;
+   /* background-image: linear-gradient(to right,black,rgb(217, 20, 20),rgb(5, 5, 88)); */
+   
+    display: flex;
+    justify-content: center;
+}
+.top{
+    width: 700px;
+    height:60px;
+  
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: rgb(145, 137, 137);
+}
+.start:hover{
+    text-decoration: underline;
+    color: rgb(199, 8, 199);
+}
+.contact{
+    width: 100px;
+    height: 30px;
+    border-radius: 15px;
+    color: white;
+    background-color: rgb(240, 66, 202);
+    border: none;
+}
+.name{
+    height:70vh;
+    width: inherit;
+   
+    display: flex;
+   
+}
+.myself{
+    height: inherit;
+    width: 50vw;
+   
+ 
+    
+    
+}
+.photo{
+    height: inherit;
+    width: 50vw;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.frame{
+    height: 300px;
+    width: 300px;
+   
+    background-color: blue;
+    background-image: url(./shalini\ portfolio.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hey{
+    color:white;
+    margin-left: 50px;
+    margin-top: 80px;
+    font-size: 18px;
+}
+.shalu{
+    font-size: 53px;
+    color: white;
+    margin-left: 45px;
+    font-family: serif;
+    font-weight: bold;
+    margin-top: -10px;
+}
+.prof{
+font-size:19px ;
+color: white;
+margin-left:42px ;
+font-weight: bold;
+margin-top: -45px;
+font-family: sans-serif;
+}
+.block{
+    height: 170px;
+    width: 500px;
+    
+    margin-top: 50px;
+    margin-left: 70px;
+    display: flex;
+    justify-content: space-between;
+   
+}
+.serv{
+    height:170px ;
+    width: 150px;
+    
+    background-color: blue;
+    border-style: dashed;
+    display: flex;
+    
+    justify-content: center;
+}
+.pro{
+    height:170px ;
+    width: 150px;
+    border-style: dashed;
+    display: flex;
+    justify-content: center;
+    
+    background-color: rgb(32, 179, 179);
+}
+.abt{
+    height:170px ;
+    width: 150px;
+    border-style: dashed;
+    display: flex;
+    justify-content: center;
+    
+    background-color: rgb(132, 215, 48);
+}
+h1{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    font-size: bold;
+}
+#about{
+    height: 300px;
+    width: 700px;
+    background-color: rgba(128, 128, 128, 0.205);
+    border-radius: 25px;
+    /* display: flex; */
+    justify-content: center;
+}
+#aboutme{
+    display: flex;
+    justify-content: center;
+}
+#skil{
+    font-size: 43px;
+    color: white;
+    text-align: center;
+}
+.skills{
+    height: 500px;
+    width: 1300px;
+    background-color: rgba(66, 57, 57, 0.836);
+   border-radius: 15px;
+}
+.s1box{
+    display: flex;
+    justify-content: center;
+}
+.d1{
+    height: 20%;
+    background-color:rgba(128, 128, 128, 0.587);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.s1{
+    height: 80%;
+    width: 100%;
+    /* background-color:brown; */
+   /* display: grid;
+   justify-content: center; */
+   display: flex;
+   
+}
+.sk1{
+    /* height: 80%; */
+    width: 50%;
+    background-color: rgba(66, 57, 57, 0.836);
+    display: grid;
+    justify-content: center;
+}
+.sk2{
+    /* height: 80%; */
+    width: 50%;
+    background-color: rgba(66, 57, 57, 0.836);
+    display: grid;
+    justify-content: center;
+}
+ /* .sk2{
+    height: inherit;
+    width: 50%;
+    background-color: blue; 
+}  */
+ .myskills{
+    font-size: 30px;
+    color: white;
+    font-family: serif;
+}
+.r1{
+height: 50px;
+width: 400px;
+background-color:  rgba(66, 57, 57, 0.836);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.r2{
+height: 50px;
+width: 400px;
+background-color:  rgba(66, 57, 57, 0.836);
+display: flex;
+align-items: center;
+justify-content: center;
+
+
+}
+.r3{
+height: 50px;
+width: 400px;
+background-color:  rgba(66, 57, 57, 0.836);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.dd1{
+    height: 5px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: black;
+}
+.ddd1{
+    height: inherit;
+    width: 70%;
+    background-color: blue;
+}
+.dd2{
+    height: 5px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: black;
+}
+.ddd2{
+    height: inherit;
+    width: 80%;
+    background-color: blue;
+}
+.dd3{
+    height: 5px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: black;
+}
+.ddd3{
+    height: inherit;
+    width: 90%;
+    background-color: blue;
+}
+.dd4{
+    height: 5px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: black;
+}
+.ddd4{
+    height: inherit;
+    width: 90%;
+    background-color: blue;
+}
+.dd5{
+    height: 5px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: black;
+}
+.ddd5{
+    height: inherit;
+    width: 50%;
+    background-color: blue;
+}
+
+.dd6{
+height: 5px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: black;
+}
+.ddd6{
+     height: inherit;
+    width: 50%;
+    background-color: blue;
+}
+pre{
+    font-size: 19px;
+    color: whitesmoke;
+} 
+
+.project{
+display: flex;
+justify-content: space-evenly;
+}
+.p1{
+    height: 150px;
+    width: 320px;
+    background-color: aliceblue;
+  background-image: url(https://www.medianama.com/wp-content/uploads/2018/05/Flipkart-Cmn.jpeg.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+    
+    
+}
+.p2{
+     height: 150px;
+    width: 320px;
+    background-color: aliceblue; 
+    background-image: url(https://c.ndtvimg.com/2025-04/ogp7i0fc_spotify-erhht-im-sommer-2025-erneut-die-preise-jhrlich-wird-das-zur-regel_625x300_30_April_25.jpg?im=FitAndFill,algorithm=dnn,width=1200,height=738);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.p3{
+      height: 150px;
+    width: 320px;
+    background-color: aliceblue;
+    background-image: url(https://www.softwebsolutions.com/wp-content/uploads/2023/07/Emotion-recognition.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.pro1{
+    display: flex;
+    justify-content: center;
+
+}
+.pname{
+    color: azure;
+    font-size: 33px;
+}
+.cvb{
+    height: 50px;
+    width: 152px;
+    background-color: yellow;
+    color: black;
+    font-size: 19px;
+    font-weight: bold;
+    margin-left: 40px;
+    border-radius: 10px;
+}
+.sp{
+    color: whitesmoke;
+    text-align: center;
+    font-size: 18px;
+}
+form{
+display:flex;
+flex-direction:column;
+gap:20px;
+width:400px;
+margin:auto;
+}
+
+input, textarea{
+padding:15px;
+border:none;
+border-radius:5px;
+background-color: rgba(128, 128, 128, 0.658);
+color: whitesmoke;
+}
+
+
+
+
+
+
+
+
